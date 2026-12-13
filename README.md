@@ -42,6 +42,10 @@ function App() {
 }
 ```
 
+For a step-by-step walkthrough from install to a working themed screen, plus composed
+form, dialog and layout recipes, see the
+[Getting started guide](https://github.com/antjanus/cottage-ui/blob/main/docs/GETTING_STARTED.md).
+
 ## Theming
 
 Cottage UI ships four themes — **cottage** (the signature AJ palette: warm clay,
@@ -99,6 +103,7 @@ cottage-ui/
 
 ## Documentation
 
+- [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md) - Install-to-first-screen guide and usage recipes
 - [AGENTS.md](AGENTS.md) - Agent and component architecture conventions
 - [CLAUDE.md](CLAUDE.md) - AI coding-agent guidance
 - [CREATE_COMPONENT_PROMPT.md](CREATE_COMPONENT_PROMPT.md) - Step-by-step component creation workflow

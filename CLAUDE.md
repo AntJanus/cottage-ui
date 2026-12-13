@@ -61,9 +61,10 @@ clean, build emits `dist/cottage-ui.js` (14.92 kB), `dist/cottage-ui.umd.cjs` (1
 | `lib/tailwind.css` | Semantic color tokens and the four themes |
 | `lib/<Component>/` | One folder per component: `.tsx`, `.test.tsx`, `.stories.tsx` |
 | `lib/test/setup.ts` | Vitest setup (jest-dom matchers) |
+| `lib/Recipes/` | Tested usage recipes (form, dialog, layout) and their stories; built only from `lib/main.ts` exports, not exported themselves |
 | `src/` | Local demo app only — **never published** |
 | `.storybook/` | `main.ts` + `preview.tsx` (theme/mode toolbar lives here) |
-| `docs/` | Phase summaries, type-bundling notes, demo screenshot |
+| `docs/` | `GETTING_STARTED.md` (install-to-first-screen guide), phase summaries, type-bundling notes, demo screenshot |
 | `dist/` | Build output, gitignored |
 
 ### Build and packaging
