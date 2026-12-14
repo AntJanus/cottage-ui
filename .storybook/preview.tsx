@@ -27,6 +27,8 @@ const withTheme: Decorator = (Story, context) => (
 );
 
 const preview: Preview = {
+	// Generates a Docs page (props table plus live examples) for every component.
+	tags: ['autodocs'],
 	decorators: [withTheme],
 	globalTypes: {
 		theme: {
