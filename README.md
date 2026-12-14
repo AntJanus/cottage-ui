@@ -4,6 +4,11 @@
 
 A React component library built with TypeScript, TailwindCSS, and Vite. Created as part of the [Build A React UI Library series](https://www.youtube.com/playlist?list=PLcfAVClOb1BiA6oIfHQ6Am3lpWzOmMO6J).
 
+## Documentation site
+
+Browse every component with its props table and live examples at
+**https://antjanus.github.io/cottage-ui/**. It is the Storybook, rebuilt and deployed to GitHub Pages on every push to `main`.
+
 ## Demo
 
 ![Cottage UI Components](docs/demo.png)

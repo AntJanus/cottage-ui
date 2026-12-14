@@ -134,6 +134,19 @@ attributes pass through and `className` composes with the internal classes.
 - `.github/workflows/ci.yml` runs lint, test, build on PRs and pushes to `main`, plus a dist
   check that fails if `dist/vite.svg` appears or `dist/cottage-ui.d.ts` is missing.
 
+## Documentation site
+
+The Storybook is published at https://antjanus.github.io/cottage-ui/ by
+`.github/workflows/docs.yml` (GitHub Pages, source set to GitHub Actions), on every push to
+`main` and on manual dispatch. It runs `npm run build-storybook` and uploads `storybook-static/`.
+Storybook's output uses relative asset paths, so the `/cottage-ui/` subpath needs no base setting.
+
+- `tags: ['autodocs']` in `.storybook/preview.tsx` gives every component a Docs page with a props
+  table and live examples; keep `argTypes` descriptions in each story up to date, they feed that table.
+- `.storybook/main.ts` drops the `vite:dts` plugin from the merged `vite.config.ts`, so the docs
+  build does not need a prior `npm run build`.
+- The docs workflow is separate from semantic-release; docs-only changes use `docs:`/`ci:` commits.
+
 Note: `RELEASE_CHECKLIST.md` still describes a manual `npm version` / `npm publish` flow and
 calls semantic-release "future". That document is stale — semantic-release has been live since
 the v2.0.0 release. Follow this file, not that one.
